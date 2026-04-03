@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "vH/GjdJP6vA=",
+  "success": true,
+  "projectFilePath": "/home/widua/C#Projects/LinqConsoleLab/LinqConsoleLab.PL.csproj",
+  "expectedPackageFiles": [
+    "/home/widua/.nuget/packages/microsoft.netcore.app.ref/9.0.13/microsoft.netcore.app.ref.9.0.13.nupkg.sha512",
+    "/home/widua/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.13/microsoft.aspnetcore.app.ref.9.0.13.nupkg.sha512",
+    "/home/widua/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.13/microsoft.netcore.app.host.linux-x64.9.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
